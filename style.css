@@ -1,0 +1,130 @@
+/* ------------------ RESET ------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ------------------ BODY ------------------ */
+body {
+  background: linear-gradient(180deg, #ffe4ec, #ffc2d1);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+/* ------------------ CONTAINER ------------------ */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  padding: 24px 16px 60px;
+  text-align: center;
+}
+
+/* ------------------ HERO ------------------ */
+.hero h1 {
+  font-size: 2.4rem;
+  margin-top: 24px;
+}
+
+.hero h2 {
+  font-size: 1.4rem;
+  color: #ff4d6d;
+  margin: 10px 0 30px;
+}
+
+/* ------------------ MESSAGE ------------------ */
+.message h3 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.message p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* ------------------ SLIDER ------------------ */
+.slider-section {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.slider {
+  position: relative;
+  width: 260px;
+  height: 360px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* IMAGE */
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.08);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ------------------ FOOTER ------------------ */
+.footer {
+  margin-top: 50px;
+  font-size: 1.1rem;
+}
+
+/* ================================================= */
+/* 📱 MOBILE FIRST (default)                          */
+/* ================================================= */
+
+/* ================================================= */
+/* 💻 TABLET                                         */
+/* ================================================= */
+@media (min-width: 768px) {
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .hero h2 {
+    font-size: 1.6rem;
+  }
+
+  .slider {
+    width: 320px;
+    height: 420px;
+  }
+}
+
+/* ================================================= */
+/* 🖥 DESKTOP                                        */
+/* ================================================= */
+@media (min-width: 1024px) {
+
+  .container {
+    padding-top: 40px;
+  }
+
+  .message p {
+    font-size: 1.1rem;
+  }
+
+  .slider {
+    width: 360px;
+    height: 480px;
+  }
+}
